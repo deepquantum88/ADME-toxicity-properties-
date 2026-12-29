@@ -2,7 +2,7 @@
 
 ## DILI quantum SVM
 
-[Open the executed notebook](assets/qadme/code/DILI-QSVM/DILI-QSVM.ipynb) · [Read the five-page PDF](assets/qadme/code/DILI-QSVM/DILI-QSVM.pdf) · [View the kernel matrix](assets/qadme/code/DILI-QSVM/kernel.png) · [Dependencies](assets/qadme/code/DILI-QSVM/requirements.txt)
+[Open the executed notebook](../notebooks/DILI-QSVM.ipynb) · [Read the five-page PDF](../documentation/DILI-QSVM.pdf) · [View the kernel matrix](../figures/quantum-kernel-matrix.png) · [Dependencies](../requirements.txt)
 
 This example uses the 16-qubit linear ZZ feature map with two repetitions from [Bhatia, Saggi and Kais (2023)](https://doi.org/10.1021/acs.jcim.3c01079). It simulates states locally and trains an SVM on their squared overlaps.
 
